@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "Code",
+    "title": "700+ Coding Problems Solved",
+    "description": "500+ on GeeksforGeeks & 200+ on LeetCode, demonstrating advanced algorithmic optimization and system design skills."
+  },
+  {
+    "icon": "Award",
+    "title": "Smart India Hackathon Finalist",
+    "description": "Advanced through SIH 2023 & 2024 college-level rounds by collaborating in agile teams to propose innovative AI-driven solutions."
+  },
+  {
+    "icon": "Users",
+    "title": "Microsoft Learn Student Club PR",
+    "description": "Spearheaded outreach, coordinated 5+ workshops engaging 300+ students, and boosted participation by 35%."
+  },
+  {
+    "icon": "Badge",
+    "title": "Certifications",
+    "description": "AWS Cloud Architecting, Microsoft Certified Azure AI Engineer Associate, and Harvard's CS50AI."
+  }
+]

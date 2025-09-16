@@ -1,0 +1,17 @@
+[
+  {
+    "image": "img1.jpg",
+    "category": "FeedBack",
+    "title": "MLSC Workshop"
+  },
+  {
+    "image": "img2.jpg",
+    "category": "Flask Edition",
+    "title": "InfinityCode-MLSC EVENT"
+  },
+  {
+    "image": "img3.jpg",
+    "category": "BootCamp",
+    "title": "GenAi BootCamp-TCS"
+  }
+]

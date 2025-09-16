@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Sentinel Store – Decentralized Storage System",
+    "description": "Engineered a P2P storage system using DHT and Shamir's Secret Sharing, delivering 30% faster retrieval and resilient fault-tolerance.",
+    "tags": ["DHT", "Encryption", "P2P"],
+    "liveLink": "#",
+    "githubLink": "https://github.com/NarkidimilliSaketh/SentinelStore.git"
+  },
+  {
+    "title": "IqIgnite – Quiz Platform",
+    "description": "Orchestrated a team of 4 to build a dynamic IQ-based quiz app with adaptive difficulty, achieving a 40% reduction in load time.",
+    "tags": ["API Optimization", "Responsive UI"],
+    "liveLink": "#",
+    "githubLink": "https://github.com/your-username/iqignite-repo"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "education": [
+    {
+      "title": "Sri Vasavi Engineering College",
+      "subtitle": "B.Tech in Computer Science and Engineering (AI)",
+      "date": "Nov 2022 - 2026",
+      "description": "CGPA: 9.15*/10."
+    },
+    {
+      "title": "Sri Chaitanya Junior College",
+      "subtitle": "Percentage: 95%",
+      "date": "Jun 2020 - Mar 2022",
+      "description": "Completed higher secondary education with a focus on science and mathematics."
+    },
+    {
+      "title": "Infant Jesus E.M. High School",
+      "subtitle": "Percentage: 97.5%",
+      "date": "Mar 2019 - Mar 2020",
+      "description": "Completed secondary school education with top academic performance."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Product Development Intern",
+      "subtitle": "NIT Andhra Pradesh",
+      "date": "May 2025 - Aug 2025",
+      "description": "Developed and deployed an AI-powered tutor using RAG, handling 10k+ queries with sub-1.2s latency. Architected a scalable MongoDB schema for 200+ students."
+    }
+  ]
+}

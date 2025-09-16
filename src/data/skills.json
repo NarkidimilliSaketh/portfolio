@@ -1,0 +1,9 @@
+[
+  { "title": "Languages", "skills": ["Java", "Python", "C"] },
+  { "title": "Version Control", "skills": ["Git", "GitHub"] },
+  { "title": "AI/ML & Tools", "skills": ["LangChain","LangGraph","RAG Systems","Vector Databases (Faiss)","pydantic"] },
+  { "title": "Databases & Systems", "skills": ["MongoDB", "SQL", "Query Optimization"] },
+  { "title": "Core Concepts", "skills": ["Data Structures & Algorithms", "System Design", "Computer Networks"] },
+  { "title": "Soft Skills", "skills": ["Leadership", "Collaboration", "Public Speaking","Team Management"] },
+  { "title": "Frame Works", "skills": ["Reactjs","Django","Flask"] }
+]
